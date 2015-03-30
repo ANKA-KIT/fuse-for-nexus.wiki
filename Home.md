@@ -13,7 +13,7 @@ After application was installed it could be started by a command: NXFS [FUSE opt
 
 The application starts in read only mode, so one cannot write new files or folders, neither update existing. Otherwise it is fully accessible, therefore one can easily browse through it, open files with any tools, and copy files or folders in another place on local disk. To unmount the FUSE one should type the following command:
 
-fusermount -u <your_mountdir>
+fusermount -u \<your_mountdir\>
 
 Log file description
 
