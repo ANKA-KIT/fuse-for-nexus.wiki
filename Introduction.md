@@ -19,4 +19,4 @@ Log file description
 
 While application is running it writes the log file to help user understand what went wrong in application. Log file is located in /tmp/NXFS.log. Log file contains different types of errors. Errors caused by wrong or inappropriate values from XML file will have the description of problem, and the nxobject that cause the problem. There are also some messages that may be not an error message, but they will explain why was chosen the current way of representation.
 
-XML
+[XML](XML)
