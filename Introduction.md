@@ -8,7 +8,7 @@ After application was installed it could be started by a command: NXFS [FUSE opt
 
 1. FUSE options can be found by typing the command: NXFS -h.
 2. XML file is optional. There is a default xml file stored in install_prefix}/share/rules.xml. So there are two ways to set up or update a xml rules description. First one is to change the default xml file, second one is to create xml file and pass it as a parameter to application.
-3. [NeXus](/NeXus/) file. Up to now the only supported NeXus format is hdf5.
+3. [NeXus]([NeXus]) file. Up to now the only supported NeXus format is hdf5.
 4. mountdir. It is directory to be used to mount the FUSE there. This directory should be empty. 
 
 The application starts in read only mode, so one cannot write new files or folders, neither update existing. Otherwise it is fully accessible, therefore one can easily browse through it, open files with any tools, and copy files or folders in another place on local disk. To unmount the FUSE one should type the following command:
